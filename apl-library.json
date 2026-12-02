@@ -1,0 +1,20 @@
+{
+  "name": "oci",
+  "package": "oci",
+  "version": "1.0.0",
+  "title": "مكتبة oci — أوراكل السحابية للغة APL",
+  "description": "أوراكل السحابية. كلمات عربية للغة APL تلف حزمة oci.",
+  "entry": "oci_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oci"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oci"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oci"
+}
